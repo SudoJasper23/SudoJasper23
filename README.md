@@ -1,0 +1,23 @@
+<h1 align="center">Hi, I'm Sodeeq 👋</h1>
+<p align="center"><b>Cybersecurity student · Frontend developer · Founder</b></p>
+
+---
+
+### 🔐 About me
+- 🎓 BSc (Hons) Cybersecurity at the **University of West London**
+- 🧑‍💻 Frontend background: **React Native, Expo, Kotlin / Jetpack Compose**
+- 🏴 Co-organiser of **HackUWL**, the UWL student hackathon
+- 🎯 Right now: hands-on offensive security on TryHackMe, working toward **CREST CRT**
+- 💼 Open to **2027 cyber security graduate roles and internships**
+
+### 🛡️ TryHackMe
+[![TryHackMe](https://tryhackme-badges.s3.amazonaws.com/sodeeq.gbadegesin.png)](https://tryhackme.com/p/sodeeq.gbadegesin)
+
+📓 Room write-ups and notes → **[tryhackme-writeups](https://github.com/SudoJasper23/tryhackme-writeups)**
+
+### 🧰 Tools and skills
+`Linux` `Nmap` `Burp Suite` `Wireshark` `Metasploit` `Python` `Bash` `Git` `React Native` `Kotlin`
+
+### 📫 Connect
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sodeeq-olalekan-gbadegesin-127137216)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/sodeeq.gbadegesin)
