@@ -11,7 +11,7 @@
 - 💼 Open to **2027 cyber security graduate roles and internships**
 
 ### 🎮 Featured project
-**[Freshers](https://github.com/SudoJasper23/freshers)**: an open-world UK uni-life game by DEGESH, playable in the browser. Three.js + Vite front end, Supabase backend (auth, Row Level Security, realtime), Stripe payments via a signature-verified webhook. Unity 6 version in progress.
+**[Freshers](https://github.com/SudoJasper23/freshers)**: my own idea and project. An open-world UK uni-life game I created and lead, playable in the browser and published under my company, DEGESH. Three.js + Vite front end, Supabase backend (auth, Row Level Security, realtime), Stripe payments via a signature-verified webhook. Unity 6 version in progress.
 
 ### 🛡️ TryHackMe
 [![TryHackMe](https://tryhackme-badges.s3.amazonaws.com/sodeeq.gbadegesin.png)](https://tryhackme.com/p/sodeeq.gbadegesin)
